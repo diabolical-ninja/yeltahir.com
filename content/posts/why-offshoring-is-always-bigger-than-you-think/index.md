@@ -88,6 +88,8 @@ $$
 | 10% | 50% | 20% |
 | 25% | 75% | 100% |
 
+{{< image src="offshoring-savings-targets.png" alt="Lines for 5%, 15%, and 30% total salary savings. When offshore roles pay 50% less, 10%, 30%, and 60% of the workforce must move offshore, respectively. Each line starts where 100% of roles must move." linked=false >}}
+
 {{< image src="offshoring-savings.png" alt="Share of the workforce that must move offshore to cut salary costs by 30%: 37.5%, 50%, or 75% when offshore salaries are 20%, 40%, or 60% of onshore salaries, respectively." linked=false >}}
 
 This tells us two things:
