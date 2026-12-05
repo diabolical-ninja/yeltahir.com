@@ -20,6 +20,8 @@ When these announcements are made, other than the general dislike, there's often
 
 I'm often quite surprised at the surprise! The maths is clear. It only works with large numbers.
 
+# The model
+
 Let's set up the model. We start with an entirely onshore workforce, keep total headcount constant, and replace each role moved offshore one-for-one. Obviously there are other costs involved in running a business but typically people represent the largest cost.
 
 If our total workforce is *N* people, earning an average onshore salary of $S_{\text{on}}$, our starting total cost is:
@@ -88,13 +90,34 @@ $$
 | 10% | 50% | 20% |
 | 25% | 75% | 100% |
 
-{{< image src="offshoring-savings-targets.png" alt="Lines for 5%, 15%, and 30% total salary savings rise as offshore salaries approach onshore salaries. Each line reaches 100% of the workforce at 95%, 85%, and 70% of onshore salary, respectively." linked=false >}}
-
-{{< image src="offshoring-savings.png" alt="Share of the workforce that must move offshore to cut salary costs by 30%: 37.5%, 50%, or 75% when offshore salaries are 20%, 40%, or 60% of onshore salaries, respectively." linked=false >}}
+<figure aria-labelledby="total-savings-caption">
+  <figcaption id="total-savings-caption">
+    <strong>How much of the workforce has to move offshore?</strong><br>
+    <small>Relative to total salary savings</small>
+  </figcaption>
+  <div id="total-savings-chart" role="group" aria-label="To cut salary costs by 30%, move 37.5%, 50%, or 75% of the workforce when offshore pay is 20%, 40%, or 60% of onshore pay, respectively.">
+    <p>To cut salary costs by 30%, move 37.5%, 50%, or 75% of the workforce when offshore pay is 20%, 40%, or 60% of onshore pay, respectively.</p>
+  </div>
+</figure>
 
 This tells us two things:
 
 1. As the discount on offshore relative to onshore shrinks, the proportion required to obtain a given saving grows exponentially.
 2. We can never move more than 100% of the workforce, ignoring redundancies, and thus the maximum saving is exactly the wage gap.
 
+<figure aria-labelledby="salary-reduction-caption">
+  <figcaption id="salary-reduction-caption">
+    <strong>How much of the workforce has to move offshore?</strong><br>
+    <small>Relative to the salary reduction per offshore role</small>
+  </figcaption>
+  <div id="salary-reduction-chart" role="group" aria-label="For 5%, 15%, or 30% target savings, the workforce required reaches 100% at 95%, 85%, or 70% of onshore pay, respectively.">
+    <p>For 5%, 15%, or 30% target savings, the workforce required reaches 100% at 95%, 85%, or 70% of onshore pay, respectively.</p>
+  </div>
+</figure>
+
+# Go big, or don't bother
+
 In order to achieve meaningful savings, a sizeable portion of the workforce must move. This is largely why, when you hear company announcements about offshoring, it's never a few jobs here or a few jobs there it’s “...this many thousand to move…”. Anything less and it's not worth it.
+
+<script defer src="plotly-basic-2.35.2.min.js"></script>
+<script defer src="offshoring-charts.js"></script>
