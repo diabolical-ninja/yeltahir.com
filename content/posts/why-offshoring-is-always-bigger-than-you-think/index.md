@@ -115,7 +115,7 @@ This tells us two things:
   </div>
 </figure>
 
-# Go big, or don't bother
+# Go big, or stay at home
 
 In order to achieve meaningful savings, a sizeable portion of the workforce must move. This is largely why, when you hear company announcements about offshoring, it's never a few jobs here or a few jobs there it’s “...this many thousand to move…”. Anything less and it's not worth it.
 
