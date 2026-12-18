@@ -1,1 +1,4 @@
 resources/_gen/assets/scss/lib/mermaid/
+
+# Theme build tooling; recreate with npm install in themes/LoveIt
+themes/LoveIt/node_modules/
